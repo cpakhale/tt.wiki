@@ -109,6 +109,11 @@ root@chef ~]# chef-client
 
 
 
+https://techmahindra-my.sharepoint.com/personal/tg00333354_techmahindra_com/Documents/Forms/All.aspx?slrid=6f662d9e-b04f-4000-c096-d3cb86fdb7ab&RootFolder=%2Fpersonal%2Ftg00333354_techmahindra_com%2FDocuments%2FChef&FolderCTID=0x0120008A5CB489B49CCF41B86C8299D6988C3A
+
+
+
+
 
 
 
